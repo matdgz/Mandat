@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Macron Mandate Progress",
+  "description": "Displays a loading bar and percentage of Emmanuel Macron's mandate.",
+  "version": "1.0.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.svg",
+      "48": "icons/icon48.svg",
+      "128": "icons/icon128.svg"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "scripts": ["background.js"],
+    "persistent": false
+  },
+  "permissions": ["alarms", "storage"],
+  "icons": {
+    "16": "icons/icon16.svg",
+    "48": "icons/icon48.svg",
+    "128": "icons/icon128.svg"
+  }
+
+  ,"browser_specific_settings": {
+    "gecko": {
+      "id": "mandate-progress@example.com",
+      "strict_min_version": "91.0"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+:root{--bg:#ffffff;--accent:#2b6cb0;--muted:#666}
+*{box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{margin:0;padding:12px;background:var(--bg);color:#111;width:320px}
+.container h1{font-size:16px;margin:0 0 10px}
+.progress-wrap{background:#eee;border-radius:8px;height:18px;overflow:hidden}
+.progress-bar{height:100%;width:0;background:linear-gradient(90deg,var(--accent),#4aa3e0);transition:width 400ms}
+.percent{text-align:right;margin-top:8px;font-weight:700}
+.choices{margin-top:12px;display:flex;flex-direction:column;gap:6px}
+.choices label{font-size:13px}
+.custom{margin-top:8px;display:flex;gap:8px;align-items:center}
+.custom input[type=date]{font-size:13px}
+.hidden{display:none}
+.actions{display:flex;gap:8px;margin-top:12px}
+button{flex:1;padding:8px;border-radius:6px;border:1px solid #ccc;background:#fafafa;cursor:pointer}
+.note{display:block;margin-top:10px;color:var(--muted);font-size:12px}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Macron Mandate Progress</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Mandate Progress</h1>
+
+    <label for="personSelect">Person:</label>
+    <select id="personSelect">
+      <option value="macron">Emmanuel Macron</option>
+      <option value="trump">Donald Trump</option>
+    </select>
+
+    <div class="progress-wrap" style="margin-top:8px;">
+      <div id="progress" class="progress-bar"></div>
+    </div>
+    <div id="percent" class="percent">0%</div>
+
+    <div class="choices" id="choices"></div>
+
+    <div id="customDates" class="custom hidden">
+      <label>Start: <input type="date" id="startDate"></label>
+      <label>End: <input type="date" id="endDate"></label>
+    </div>
+
+    <div class="actions">
+      <button id="refresh">Refresh</button>
+      <button id="save">Save</button>
+    </div>
+
+    <small class="note">Dates shown are inclusive; percentage updates in real time.</small>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
